@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+.font-headline {
+    font-family: 'Manrope', sans-serif;
+}
+
+/* Стилизация select элементов - кнопка */
+select {
+    background-color: var(--color-primary, rgb(53, 184, 99)) !important;
+    color: rgb(255, 255, 255) !important;
+    border: 2px solid var(--color-primary, rgb(53, 184, 99)) !important;
+    border-radius: 12px !important;
+    padding: 12px 16px !important;
+    font-size: 14px !important;
+    cursor: pointer !important;
+    appearance: none !important;
+    transition: all 0.2s ease !important;
+    font-weight: 500 !important;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e") !important;
+    background-repeat: no-repeat !important;
+    background-position: right 12px center !important;
+    background-size: 20px !important;
+    padding-right: 44px !important;
+}
+
+select:hover {
+    background-color: rgb(45, 160, 85) !important;
+    border-color: rgb(45, 160, 85) !important;
+}
+
+select:focus {
+    outline: none !important;
+    background-color: var(--color-primary, rgb(53, 184, 99)) !important;
+    border-color: rgb(255, 255, 255) !important;
+    box-shadow: 0 0 0 3px rgba(53, 184, 99, 0.3) !important;
+}
+
+/* Стилизация dropdown меню - опции */
+select option {
+    background-color: rgb(248, 248, 250) !important;
+    color: rgb(28, 27, 31) !important;
+    padding: 10px 12px !important;
+    border: none !important;
+    font-weight: 400 !important;
+}
+
+select option:hover {
+    background: linear-gradient(rgb(53, 184, 99), rgb(53, 184, 99)) !important;
+    background-color: rgb(53, 184, 99) !important;
+    color: rgb(255, 255, 255) !important;
+}
+
+select option:checked {
+    background: linear-gradient(rgb(53, 184, 99), rgb(53, 184, 99)) !important;
+    background-color: rgb(53, 184, 99) !important;
+    color: rgb(255, 255, 255) !important;
+}
